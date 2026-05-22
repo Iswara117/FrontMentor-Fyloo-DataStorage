@@ -208,7 +208,7 @@ body::after {
   top: 50%;
   left: .195rem;
   transform: translateY(-50%);
-  width: 12.5rem;
+  width: 75%;
   position: absolute;
 }
 .progress-bar::after {
@@ -217,7 +217,7 @@ body::after {
   border-radius: 50%;
   height: .65rem;
   top: 50%;
-  left: 11.9rem;
+  left: calc(75% - .6rem);;
   transform: translateY(-50%);
   width: .65rem;
   position: absolute;
